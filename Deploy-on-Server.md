@@ -4,7 +4,7 @@
 
 ```bash
 # SSH in
-ssh -i your-key.pem ubuntu@54.12.34.56
+ssh -i your-key.pem ubuntu@<IP_ADDRESS>
 
 # Run one-time setup
 git clone https://github.com/your/sway.git /home/ubuntu/sway
