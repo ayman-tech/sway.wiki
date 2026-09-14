@@ -7,8 +7,8 @@
 ssh -i your-key.pem ubuntu@<IP_ADDRESS>
 
 # Run one-time setup
-git clone https://github.com/your/sway.git /home/ubuntu/sway
-cd /home/ubuntu/sway
+git clone https://github.com/ayman-tech/sway.git
+cd sway
 bash deploy/setup.sh
 
 # Fill in env vars
