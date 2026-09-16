@@ -2,6 +2,11 @@
 
 # First deploy (on the server)
 
+### Prerequisite
+- install [UV](https://docs.astral.sh/uv/getting-started/installation/)
+- add uv to path if `uv --version` gives error and uv is already installed.
+- 
+
 ```bash
 # SSH in
 ssh -i your-key.pem ubuntu@<IP_ADDRESS>
